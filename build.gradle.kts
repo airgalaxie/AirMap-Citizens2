@@ -7,6 +7,7 @@ version = libs.versions.pluginVersion.get()
 
 repositories {
     mavenLocal()
+    mavenCentral()
     maven("https://hub.spigotmc.org/nexus/content/groups/public/")
     maven("https://repo.mikeprimm.com/")
     maven("https://maven.citizensnpcs.co/repo")
