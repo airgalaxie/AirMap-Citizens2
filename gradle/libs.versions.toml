@@ -1,8 +1,8 @@
 [versions]
-pluginVersion = "0.44"
-apiVersion = "26.4"
-# AirMap and Dynmap share the same marker API, so the plugin compiles against Dynmap Core API 3.8
-dynmapCoreApi = "3.8"
+pluginVersion = "0.45"
+apiVersion = "26.4.1"
+# AirMap and Dynmap share the same marker API, so the plugin compiles against Dynmap Core API 3.10.0
+dynmapCoreApi = "3.10.0"
 spigotApi = "26.4.1-R0.1-SNAPSHOT"
 citizensApi = "2.0.45-SNAPSHOT"
 javaRelease = "25"
