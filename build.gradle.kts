@@ -10,6 +10,12 @@ repositories {
     mavenCentral()
     maven("https://hub.spigotmc.org/nexus/content/groups/public/")
     maven("https://repo.mikeprimm.com/")
+    ivy {
+        url = uri("https://github.com/webbukkit/dynmap/releases/download/")
+        patternLayout { artifact("ce-[revision]/[artifact]-[revision].[ext]") }
+        content { includeModule("us.dynmap", "DynmapCoreAPI") }
+        metadataSources { artifact() }
+    }
     maven("https://maven.citizensnpcs.co/repo")
 }
 
